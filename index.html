@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Arena Sport: notícias, resultados e informação sobre o mundo dos esportes.">
+  <meta name="theme-color" content="#101c32">
+  <title>Arena Sport | O esporte acontece. A Arena conta!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Arena Sport início">ARENA <span>SPORT</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#inicio">Início</a><a href="#noticias">Notícias</a><a href="#futebol">Futebol</a>
+      <a href="#outros-esportes">Outros esportes</a><a href="#sobre">Sobre</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">INFORMAÇÃO • PAIXÃO • ESPORTE</p>
+        <h1>O esporte acontece.<br><span>A Arena conta!</span></h1>
+        <p>Seu ponto de encontro com notícias, resultados e histórias de todos os esportes.</p>
+        <a class="primary-button" href="#noticias">Confira as notícias</a>
+      </div>
+      <div class="hero-art" aria-label="Ilustração esportiva decorativa">
+        <span class="ball">⚽</span><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span>
+        <span class="art-label">PAIXÃO<br>PELO JOGO</span>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Aviso editorial">
+      <strong>ARENA SPORT</strong><span>Informação com responsabilidade. Fatos antes dos rumores.</span>
+    </section>
+
+    <section class="section" id="noticias">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIQUE POR DENTRO</p><h2>Em destaque</h2></div>
+        <span class="section-note">Conteúdo de estreia</span>
+      </div>
+      <div class="news-grid">
+        <article class="feature-card">
+          <div class="card-visual football-visual"><span>⚽</span><small>FUTEBOL</small></div>
+          <div class="card-body"><p class="category">GUIA DO TORCEDOR</p><h3>O que acompanhar no mundo do futebol</h3>
+            <p>Calendários, competições, desempenho dos times e notícias confirmadas: acompanhe os assuntos que movimentam o futebol.</p>
+            <span class="meta">Conteúdo informativo • Arena Sport</span></div>
+        </article>
+        <article class="news-card">
+          <div class="card-visual basketball-visual"><span>🏀</span></div>
+          <div class="card-body"><p class="category">BASQUETE</p><h3>Além das quadras: entenda as principais competições</h3>
+            <p>Um espaço para acompanhar ligas, atletas e grandes torneios.</p><span class="meta">Conteúdo informativo</span></div>
+        </article>
+        <article class="news-card">
+          <div class="card-visual racing-visual"><span>🏎️</span></div>
+          <div class="card-body"><p class="category">AUTOMOBILISMO</p><h3>Velocidade, estratégia e tecnologia</h3>
+            <p>Notícias e explicações sobre o universo das pistas.</p><span class="meta">Conteúdo informativo</span></div>
+        </article>
+      </div>
+      <p class="editorial-note">Nota editorial: estes cards são conteúdos de apresentação, não notícias de última hora. As matérias factuais serão publicadas após checagem de fontes e datas.</p>
+    </section>
+
+    <section class="sports-section" id="outros-esportes">
+      <div class="section-heading"><div><p class="eyebrow">UM UNIVERSO DE MODALIDADES</p><h2>Todos os esportes</h2></div></div>
+      <div class="sports-grid">
+        <a href="#futebol" class="sport-tile"><span>⚽</span>Futebol</a>
+        <a href="#noticias" class="sport-tile"><span>🏀</span>Basquete</a>
+        <a href="#noticias" class="sport-tile"><span>🏎️</span>Fórmula 1</a>
+        <a href="#noticias" class="sport-tile"><span>🏐</span>Vôlei</a>
+        <a href="#noticias" class="sport-tile"><span>🎾</span>Tênis</a>
+        <a href="#noticias" class="sport-tile"><span>🥊</span>Lutas</a>
+      </div>
+    </section>
+
+    <section class="section about" id="sobre">
+      <p class="eyebrow">QUEM SOMOS</p><h2>Esporte para todo mundo.</h2>
+      <p>A Arena Sport nasce para levar informação esportiva em linguagem simples, direta e descontraída. Nosso compromisso é separar fatos de rumores, indicar fontes e corrigir informações quando necessário.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#">ARENA <span>SPORT</span></a><p>O esporte acontece. A Arena conta!</p><small>© <span id="year"></span> Arena Sport. Conteúdo sujeito a atualização.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
